@@ -1,0 +1,14 @@
+{
+  "name": "@goalwealth/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@goalwealth/config": "workspace:*",
+    "@goalwealth/domain": "workspace:*",
+    "@goalwealth/finance-core": "workspace:*"
+  }
+}
